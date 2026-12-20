@@ -104,7 +104,26 @@ http://localhost/VisionVault/
 
 ## 📸 Project Screenshots
 
-Screenshots of the actual application will be added here.
+### Home Page
+![Home](screenshots/home.png)
+
+### Eye Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Test
+![Test](screenshots/test.png)
+
+### AI Eye Monitoring
+![AI Monitoring](screenshots/ai-monitoring.png)
+
+### Eye Exercise
+![Eye Exercise](screenshots/eye-exercise.png)
+
+### Eye Risk Assessment
+![Risk Assessment](screenshots/risk-assessment.png)
+
+### Natural Eye Care
+![Natural Eye Care](screenshots/natural-eye-care.png)
 
 <!-- Add your actual screenshots here -->
 
